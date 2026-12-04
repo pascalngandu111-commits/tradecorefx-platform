@@ -1,7 +1,7 @@
 import Image from "next/image";
 import { Badge } from "@/components/ui/badge";
 import { Card } from "@/components/ui/card";
-import { Button } from "@/components/ui/button";
+import Link from "next/link";
 
 export default function InvestorsPage() {
   return (
@@ -46,15 +46,15 @@ export default function InvestorsPage() {
       <section className="mt-8 grid gap-6 lg:grid-cols-3 items-start">
         <Card className="p-6">
           <h3 className="text-lg font-semibold">Founder</h3>
-          <p className="mt-2 text-sm text-slate-600">Pascal Ng'andu — Founder & CEO</p>
+          <p className="mt-2 text-sm text-slate-600">Pascal Ng&apos;andu — Founder & CEO</p>
           <div className="mt-4">
-            <Button variant="ghost">Contact founder</Button>
+            <Link href="/contact" className="text-sm font-semibold underline underline-offset-4">Contact founder</Link>
           </div>
         </Card>
 
         <Card className="p-6 col-span-2">
           <div className="relative aspect-[4/1] w-full overflow-hidden rounded-2xl bg-slate-900">
-            <Image src="/images/founder-pascal-ngandu.jpg" alt="Pascal" fill className="object-cover" />
+            <Image src="/images/founder-pascal-ngandu.jpg" alt="Pascal" fill sizes="(min-width: 1024px) 60vw, 100vw" className="object-cover" />
           </div>
         </Card>
       </section>

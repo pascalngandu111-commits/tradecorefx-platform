@@ -1,8 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowRight, Shield, Sparkles, TrendingUp } from "lucide-react";
+import { Shield, Sparkles, TrendingUp } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
-import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
 import { HeroMarketBackground } from "@/components/hero-market-background";
 
@@ -41,10 +40,10 @@ export default function HomePage() {
             <Link href="/dashboard" className="inline-flex min-w-[180px] items-center justify-center rounded-full bg-cyan-400 px-6 py-3 text-sm font-semibold text-slate-950 transition hover:bg-cyan-300">
               Start Analysis
             </Link>
-            <Link href="/founder" className="inline-flex min-w-[180px] items-center justify-center rounded-full border border-white/15 bg-white/10 px-6 py-3 text-sm font-semibold text-white transition hover:border-cyan-300/30 hover:bg-white/15">
+            <Link href="/validation" className="inline-flex min-w-[180px] items-center justify-center rounded-full border border-white/15 bg-white/10 px-6 py-3 text-sm font-semibold text-white transition hover:border-cyan-300/30 hover:bg-white/15">
               View Validation Results
             </Link>
-            <Link href="/pricing" className="inline-flex min-w-[180px] items-center justify-center rounded-full bg-slate-800/95 px-6 py-3 text-sm font-semibold text-slate-100 transition hover:bg-slate-700/95">
+            <Link href="/platform" className="inline-flex min-w-[180px] items-center justify-center rounded-full bg-slate-800/95 px-6 py-3 text-sm font-semibold text-slate-100 transition hover:bg-slate-700/95">
               Explore Platform
             </Link>
           </div>
@@ -77,7 +76,7 @@ export default function HomePage() {
             <div className="grid gap-6 md:grid-cols-[0.95fr_0.75fr] lg:grid-cols-1">
               <div className="space-y-4">
                 <p className="text-sm uppercase tracking-[0.28em] text-cyan-200/80">Founder spotlight</p>
-                <h2 className="text-3xl font-semibold text-white">Pascal Ng'andu</h2>
+                <h2 className="text-3xl font-semibold text-white">Pascal Ng&apos;andu</h2>
                 <p className="text-sm leading-7 text-slate-300">
                   Founder & CEO · Lusaka, Zambia. Leading TradeCoreFX with a mission to deliver investor-grade systems and rigorous trade validation for the world’s most serious professional communities.
                 </p>
@@ -102,6 +101,7 @@ export default function HomePage() {
                     src="/images/founder-pascal-ngandu.jpg"
                     alt="Pascal Ng'andu founder profile"
                     fill
+                    sizes="(min-width: 1024px) 35vw, 100vw"
                     className="object-cover"
                     priority
                   />

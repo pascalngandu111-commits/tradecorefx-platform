@@ -1,5 +1,5 @@
 import { Badge } from "@/components/ui/badge";
-import { Button } from "@/components/ui/button";
+import Link from "next/link";
 import { Card } from "@/components/ui/card";
 
 const plans = [
@@ -39,7 +39,7 @@ export default function PricingPage() {
           Flexible plans for fintech teams and platform launches.
         </h1>
         <p className="mx-auto max-w-2xl text-sm leading-7 text-slate-600 dark:text-slate-300">
-          Start with a production-grade shell that supports authentication, billing, and fast product iteration.
+          Explore the proposed plans and contact TradeCoreFX for availability.
         </p>
       </div>
 
@@ -59,7 +59,9 @@ export default function PricingPage() {
                 <li key={feature}>• {feature}</li>
               ))}
             </ul>
-            <Button className="mt-8 w-full">Choose plan</Button>
+            <Link href="/contact" className="mt-8 inline-flex w-full justify-center rounded-full bg-accent px-5 py-2.5 text-sm font-semibold text-white">
+              Ask about {plan.name}
+            </Link>
           </Card>
         ))}
       </div>

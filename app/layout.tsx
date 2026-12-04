@@ -5,11 +5,8 @@ import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
 
 export const metadata: Metadata = {
-  title: "TradeCoreFX | Fintech Foundations",
-  description: "Scalable fintech architecture built with Next.js, TypeScript, Tailwind, Prisma, and modern tools.",
-  icons: {
-    icon: "/favicon.ico"
-  }
+  title: "TradeCoreFX | Institutional Market Intelligence",
+  description: "FX market snapshots, liquidity sessions, risk calculations, and trade decision logs."
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

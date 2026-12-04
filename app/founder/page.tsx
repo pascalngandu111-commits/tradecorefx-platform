@@ -1,6 +1,6 @@
 import Image from "next/image";
 import { Badge } from "@/components/ui/badge";
-import { Button } from "@/components/ui/button";
+import Link from "next/link";
 import { Card } from "@/components/ui/card";
 
 const principles = [
@@ -41,7 +41,7 @@ export default function FounderPage() {
           <Badge className="bg-slate-950/80 text-slate-100 ring-1 ring-slate-100/10">Founder</Badge>
           <div className="space-y-4">
             <h1 className="text-5xl font-semibold tracking-tight text-slate-950 dark:text-white sm:text-6xl">
-              Pascal Ng'andu
+              Pascal Ng&apos;andu
             </h1>
             <p className="text-xl font-medium text-slate-600 dark:text-slate-300">
               Founder & CEO · Lusaka, Zambia
@@ -51,8 +51,8 @@ export default function FounderPage() {
             Pascal leads TradeCoreFX with a commitment to investor-grade product discipline, enterprise-grade workflows, and a premium experience tailored for the world’s most discerning trading institutions.
           </p>
           <div className="flex flex-wrap gap-4">
-            <Button>Contact leadership</Button>
-            <Button variant="ghost">View leadership principles</Button>
+            <Link href="/contact" className="rounded-full bg-accent px-5 py-2.5 text-sm font-semibold text-white">Contact leadership</Link>
+            <a href="#leadership-principles" className="px-5 py-2.5 text-sm font-semibold underline underline-offset-4">View leadership principles</a>
           </div>
         </div>
 
@@ -62,6 +62,7 @@ export default function FounderPage() {
               src="/images/founder-pascal-ngandu.jpg"
               alt="Pascal Ng'andu"
               fill
+              sizes="(min-width: 1024px) 45vw, 100vw"
               className="object-cover"
               priority
             />
@@ -91,13 +92,13 @@ export default function FounderPage() {
         </div>
       </section>
 
-      <section className="mt-16">
+      <section id="leadership-principles" className="mt-16 scroll-mt-32">
         <div className="flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
           <div>
             <p className="text-sm uppercase tracking-[0.28em] text-slate-500 dark:text-slate-400">Leadership Principles</p>
             <h2 className="mt-4 text-3xl font-semibold text-slate-950 dark:text-white">Built on discipline, trust, and clarity.</h2>
           </div>
-          <Button variant="secondary">Explore TradeCoreFX values</Button>
+          <Link href="/company" className="text-sm font-semibold underline underline-offset-4">Explore TradeCoreFX values</Link>
         </div>
 
         <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">

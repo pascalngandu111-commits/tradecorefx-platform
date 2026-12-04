@@ -1,5 +1,5 @@
 import { Badge } from "@/components/ui/badge";
-import { Button } from "@/components/ui/button";
+import Link from "next/link";
 import { Card } from "@/components/ui/card";
 import Image from "next/image";
 
@@ -30,8 +30,8 @@ export default function PlatformPage() {
             <h3 className="text-lg font-semibold text-slate-950 dark:text-white">{m.title}</h3>
             <p className="mt-3 text-sm leading-7 text-slate-600 dark:text-slate-300">{m.desc}</p>
             <div className="mt-6 flex items-center justify-between">
-              <Button variant="ghost">Learn more</Button>
-              <Button>Demo</Button>
+              <Link href="/methodology" className="text-sm font-semibold underline underline-offset-4">Methodology</Link>
+              <Link href="/dashboard" className="text-sm font-semibold underline underline-offset-4">Open demo</Link>
             </div>
           </Card>
         ))}
@@ -48,7 +48,7 @@ export default function PlatformPage() {
             <div className="h-14 w-14 rounded-lg bg-slate-900/70" />
             <div>
               <p className="text-sm text-slate-500">Data feed</p>
-              <p className="text-sm font-semibold text-slate-950 dark:text-white">FX GlobalFeed · Latency &lt; 120ms</p>
+              <p className="text-sm font-semibold text-slate-950 dark:text-white">Historical FX snapshots</p>
             </div>
           </div>
           <div className="mt-6">
