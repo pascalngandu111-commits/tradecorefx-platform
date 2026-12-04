@@ -22,15 +22,16 @@ export function MainNav() {
   const pathname = usePathname();
 
   return (
-    <nav className="flex items-center gap-4 text-sm font-medium text-slate-600 dark:text-slate-300">
+    <nav aria-label="Main navigation" className="flex items-center gap-1 overflow-x-auto text-sm font-medium text-slate-600 dark:text-slate-300">
       {navItems.map((item) => {
         const active = pathname === item.href;
         return (
           <Link
             key={item.href}
             href={item.href}
+            aria-current={active ? "page" : undefined}
             className={cn(
-              "rounded-full px-4 py-2 transition-colors duration-150 hover:bg-slate-100 hover:text-slate-900 dark:hover:bg-slate-800 dark:hover:text-white",
+              "shrink-0 rounded-full px-4 py-2 transition-colors duration-150 hover:bg-slate-100 hover:text-slate-900 dark:hover:bg-slate-800 dark:hover:text-white",
               active && "bg-slate-100 text-slate-900 dark:bg-slate-800 dark:text-white"
             )}
           >

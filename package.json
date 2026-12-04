@@ -6,35 +6,36 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "next lint"
+    "lint": "eslint --ext .ts,.tsx app components lib"
   },
   "dependencies": {
     "@clerk/nextjs": "^6.0.0",
     "@hookform/resolvers": "^3.0.0",
-    "@prisma/client": "^5.20.0",
     "@stripe/stripe-js": "^2.0.0",
     "clsx": "^2.1.1",
     "framer-motion": "^12.0.0",
     "lucide-react": "^0.499.0",
-    "next": "15.3.1",
+    "next": "15.5.29",
     "next-themes": "^0.4.6",
+    "pg": "^8.16.3",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
     "react-hook-form": "^7.60.0",
     "recharts": "^2.8.0",
+    "server-only": "0.0.1",
     "stripe": "^12.0.0",
     "tailwind-merge": "^1.14.0",
     "zod": "^3.24.0"
   },
   "devDependencies": {
     "@types/node": "^20.14.0",
+    "@types/pg": "^8.15.5",
     "@types/react": "^18.3.4",
     "@types/react-dom": "^18.3.0",
     "autoprefixer": "^10.4.20",
     "eslint": "^8.57.0",
-    "eslint-config-next": "15.3.1",
+    "eslint-config-next": "15.5.29",
     "postcss": "^8.4.40",
-    "prisma": "^5.20.0",
     "tailwindcss": "^3.4.4",
     "typescript": "^5.6.2"
   }
